@@ -2,7 +2,7 @@
 
 An interactive Business Intelligence & OLAP decision-support web application built with **Python, Streamlit, and Plotly** and deployed continuously via **GitHub & Streamlit Community Cloud**.
 
-🔗 **Live Dashboard URL:** `https://your-username-bidm-bi-dashboard.streamlit.app` *(Update after Step 3 deployment)*
+🔗 **Live Dashboard URL:** `https://bidm-egypt-retail-bi.streamlit.app/`
 
 ---
 
